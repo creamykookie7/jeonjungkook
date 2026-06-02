@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeon Jungkook | Sitio Oficial Interactivo</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Explora la historia, discografía, programas y comunidad interactiva de Jeon Jungkook, el Golden Maknae de BTS y superestrella global de K-Pop.">
+    <meta name="keywords" content="Jungkook, BTS, Jeon Jungkook, Golden Maknae, Kpop, Seven, Standing Next To You, ARMY, Big Hit, discografía, programas">
+    <meta name="author" content="Antigravity Studio">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jeon Jungkook | Sitio Oficial Interactivo">
+    <meta property="og:description" content="Descubre la carrera del artista global Jungkook, desde su debut grupal en BTS hasta su consolidación solista con GOLDEN.">
+    <meta property="og:image" content="assets/jungkook_hero.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Jeon Jungkook | Sitio Oficial Interactivo">
+    <meta property="twitter:description" content="Explora canciones, programas, línea de tiempo y un chat interactivo para ARMYs de todo el mundo.">
+    <meta property="twitter:image" content="assets/jungkook_hero.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Custom Cursor Effect (Modern Tech Aesthetic) -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Header / Glass Navigation Bar -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#" class="logo" id="navLogo">JK<span>.</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú de navegación">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Inicio</a></li>
+                    <li><a href="#bio" class="nav-link">Biografía</a></li>
+                    <li><a href="#discography" class="nav-link">Discografía</a></li>
+                    <li><a href="#media" class="nav-link">Programas</a></li>
+                    <li><a href="#chat" class="nav-link">Comunidad</a></li>
+                    <li><a href="#feedback" class="nav-link">Opiniones</a></li>
+                </ul>
+            </nav>
+            <a href="#chat" class="cta-nav-btn">Unirse al Lounge</a>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-tag-glow">THE GOLDEN MAKNAE</div>
+                    <h1 class="hero-title">JEON <span>JUNGKOOK</span></h1>
+                    <p class="hero-description">
+                        Vocalista principal de BTS, bailarín excepcional y fenómeno solista mundial. Redefiniendo el pop contemporáneo con una voz inconfundible y carisma magnético. Bienvenido al espacio interactivo dedicado a su legado artístico.
+                    </p>
+                    <div class="hero-badges">
+                        <span class="badge">Vocalista Principal</span>
+                        <span class="badge">Bailarín Estrella</span>
+                        <span class="badge">Ícono Pop Global</span>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="#discography" class="btn btn-primary">Ver Discografía</a>
+                        <a href="#bio" class="btn btn-secondary">Descubrir Historia</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-glow"></div>
+                    <div class="hero-image-frame">
+                        <img src="assets/jungkook_hero.png" alt="Retrato artístico de Jeon Jungkook" class="hero-img">
+                    </div>
+                    <!-- Absolute Floating Cards -->
+                    <div class="floating-card fc-1">
+                        <div class="fc-icon">✨</div>
+                        <div>
+                            <h4>Billboard #1</h4>
+                            <p>Single "Seven"</p>
+                        </div>
+                    </div>
+                    <div class="floating-card fc-2">
+                        <div class="fc-icon">🎧</div>
+                        <div>
+                            <h4>+5 Billones</h4>
+                            <p>Streams en Spotify</p>
+                        </div>
+                    </div>
+                    <div class="floating-card fc-3">
+                        <div class="fc-icon">🎤</div>
+                        <div>
+                            <h4>Debut</h4>
+                            <p>13 de Junio, 2013</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Decorative Wave Background -->
+            <div class="hero-wave">
+                <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 64L48 58.7C96 53.3 192 42.7 288 48C384 53.3 480 74.7 576 80C672 85.3 768 74.7 864 64C960 53.3 1056 42.7 1152 42.7C1248 42.7 1344 53.3 1392 58.7L1440 64V120H1392C1344 120 1248 120 1152 120C1056 120 960 120 864 120C768 120 672 120 576 120C480 120 384 120 288 120C192 120 96 120 48 120H0V64Z" fill="var(--bg-dark)"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Biography / Timeline Section -->
+        <section id="bio" class="bio-section reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="sub-title">El camino del artista</span>
+                    <h2 class="section-title">Nuestra <span>Historia</span></h2>
+                    <p class="section-desc">Desde sus humildes comienzos en Busan hasta brillar en los escenarios más grandes del planeta. Un recorrido impulsado por la pasión y el esfuerzo constante.</p>
+                </div>
+                
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item left reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year">1997</span>
+                            <h3>El Nacimiento de una Estrella</h3>
+                            <p>Nacido el 1 de septiembre en Busan, Corea del Sur. Desde niño mostró gran talento deportivo y artístico, lo que lo llevó a audicionar en el programa de talentos Superstar K, captando la atención de múltiples agencias.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item right reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year">2013</span>
+                            <h3>Debut Histórico con BTS</h3>
+                            <p>Con solo 15 años de edad, debuta oficialmente como el integrante más joven (Golden Maknae) de BTS con el sencillo "2 Cool 4 Skool" y su tema principal "No More Dream", marcando el inicio de una leyenda global.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item left reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year">2020</span>
+                            <h3>Madurez Artística y "Still With You"</h3>
+                            <p>Lanza su aclamado tema solista auto-producido "Still With You" en SoundCloud como regalo para los fans. Ese mismo año, BTS logra su primer número 1 histórico en el Billboard Hot 100 con la canción "Dynamite".</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item right reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year">2022</span>
+                            <h3>Copa Mundial e Impacto Global</h3>
+                            <p>Hace historia al interpretar "Dreamers" en la ceremonia de apertura de la Copa Mundial de la FIFA en Qatar, siendo el primer artista coreano en encabezar un show inaugural de este calibre internacional.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 5 -->
+                    <div class="timeline-item left reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year">2023 - Presente</span>
+                            <h3>Era Solista y Álbum "GOLDEN"</h3>
+                            <p>Lanza su sencillo oficial "Seven" (feat. Latto), debutando en el número 1 de Billboard Hot 100 y dominando plataformas globales. Su primer álbum solista completo "GOLDEN" rompe récords absolutos de ventas y consolidando su estatus de Rey del Pop Moderno.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Discography Section with Search & Advanced Filter -->
+        <section id="discography" class="disco-section reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="sub-title">Producción Musical</span>
+                    <h2 class="section-title">Discografía <span>Seleccionada</span></h2>
+                    <p class="section-desc">Filtra y explora sus éxitos en solitario, colaboraciones icónicas y sus temas solistas dentro de la discografía grupal de BTS.</p>
+                </div>
+
+                <!-- Intelligent Search Bar and Custom Filter Controls -->
+                <div class="filter-controls-container glass-card">
+                    <div class="search-box">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 20L16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <input type="text" id="songSearchInput" placeholder="Busca una canción (ej. Seven, Euphoria, 3D)..." aria-label="Buscar canción">
+                    </div>
+                    <div class="filter-options">
+                        <div class="filter-group">
+                            <span class="filter-label">Categoría:</span>
+                            <div class="filter-chips" id="categoryChips">
+                                <button class="chip active" data-filter="all">Todos</button>
+                                <button class="chip" data-filter="solista">Solista</button>
+                                <button class="chip" data-filter="colab">Colaboración</button>
+                                <button class="chip" data-filter="bts">Con BTS</button>
+                            </div>
+                        </div>
+                        <div class="filter-group select-group">
+                            <span class="filter-label">Ordenar:</span>
+                            <select id="sortSelect" class="filter-select" aria-label="Ordenar canciones por">
+                                <option value="date-new">Más Reciente</option>
+                                <option value="date-old">Más Antigua</option>
+                                <option value="popularity">Más Popular</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Songs Grid -->
+                <div class="songs-grid" id="songsGrid">
+                    <!-- Dynamic Javascript Content Will Be Inserted Here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Detail Modal/Overlay for Discography -->
+        <div class="lyrics-modal" id="lyricsModal" aria-hidden="true" role="dialog">
+            <div class="lyrics-modal-content glass-card">
+                <button class="modal-close-btn" id="modalCloseBtn" aria-label="Cerrar modal">&times;</button>
+                <div class="modal-body-layout">
+                    <div class="modal-art-side">
+                        <div class="modal-art-glow"></div>
+                        <div class="modal-art-frame">
+                            <img src="" id="modalImg" alt="Portada del tema">
+                        </div>
+                        <h3 id="modalSongTitle">Seven</h3>
+                        <p id="modalSongArtist">Jungkook feat. Latto</p>
+                        <div class="modal-song-metadata">
+                            <span class="badge" id="modalSongYear">2023</span>
+                            <span class="badge" id="modalSongCat">Solista</span>
+                        </div>
+                    </div>
+                    <div class="modal-lyrics-side">
+                        <h4>Detalles e Información</h4>
+                        <p class="modal-song-desc" id="modalSongDesc">Este tema marcó el debut oficial de Jungkook en solitario a nivel internacional...</p>
+                        <h4>Muestra de Letra (Estribillo)</h4>
+                        <blockquote class="modal-lyrics" id="modalLyricsText">
+                            "Weight of the world on your shoulders<br>
+                            I kiss your waist and ease your mind<br>
+                            I'll be loving you right seven days a week..."
+                        </blockquote>
+                        <div class="modal-action-row">
+                            <a href="https://open.spotify.com" target="_blank" class="btn btn-primary modal-btn">
+                                <span>Escuchar en Spotify</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Variety Shows & Media Section -->
+        <section id="media" class="media-section reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="sub-title">Apariciones en Pantalla</span>
+                    <h2 class="section-title">Programas y <span>Contenido</span></h2>
+                    <p class="section-desc">Explora el carisma de Jungkook en documentales íntimos, caóticos shows de variedades y shows de telerrealidad.</p>
+                </div>
+
+                <!-- Media Filter Chips -->
+                <div class="media-filter-row">
+                    <div class="filter-chips" id="mediaChips">
+                        <button class="chip active" data-media-filter="all">Todos</button>
+                        <button class="chip" data-media-filter="variedad">Variedades</button>
+                        <button class="chip" data-media-filter="reality">Reality Shows</button>
+                        <button class="chip" data-media-filter="documental">Documentales</button>
+                    </div>
+                </div>
+
+                <!-- Media Cards Grid -->
+                <div class="media-grid" id="mediaGrid">
+                    <!-- Dynamic Media Content Inserted Here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ARMY Live Lounge (Simulated Chatroom) -->
+        <section id="chat" class="chat-section reveal">
+            <div class="container chat-container-layout">
+                <div class="chat-info-side">
+                    <span class="sub-title">Espacio Comunitario</span>
+                    <h2 class="section-title">ARMY <span>Live Lounge</span></h2>
+                    <p class="section-desc">¡Conéctate con ARMYs de todo el mundo en nuestro chat interactivo en tiempo real! Deja un comentario, saluda, o comparte tu canción favorita del álbum GOLDEN.</p>
+                    <div class="live-status-indicator">
+                        <span class="pulse-dot"></span>
+                        <span><strong id="activeUsersCount">1,482</strong> ARMYs conectados ahora</span>
+                    </div>
+                    <div class="chat-rules-card glass-card">
+                        <h4>Guía de convivencia:</h4>
+                        <ul>
+                            <li>Sé respetuoso y amable con otros fans.</li>
+                            <li>Comparte amor por los 7 integrantes de BTS.</li>
+                            <li>Evita compartir información personal.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Real Interactive Chatroom Board -->
+                <div class="chat-board-wrapper glass-card">
+                    <div class="chat-board-header">
+                        <div class="chat-board-header-info">
+                            <span class="chat-avatar-main">💜</span>
+                            <div>
+                                <h3>Sala Global ARMY</h3>
+                                <p>Canal Principal • En Vivo</p>
+                            </div>
+                        </div>
+                        <button class="chat-clear-btn" id="chatClearBtn" title="Limpiar conversación local">Limpiar</button>
+                    </div>
+                    
+                    <!-- Scrollable Chat Area -->
+                    <div class="chat-messages-area" id="chatMessagesArea">
+                        <!-- Example messages populated by Javascript -->
+                    </div>
+
+                    <!-- Chat Form Input -->
+                    <form class="chat-form" id="chatForm">
+                        <input type="text" id="chatUsernameInput" placeholder="Tu Apodo ARMY (ej. KookieFan)" required class="chat-username-input">
+                        <div class="chat-input-row">
+                            <input type="text" id="chatMessageInput" placeholder="Escribe un mensaje entusiasta..." required autocomplete="off" class="chat-message-input">
+                            <button type="submit" class="chat-send-btn" aria-label="Enviar mensaje">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feedback & Review Form -->
+        <section id="feedback" class="feedback-section reveal">
+            <div class="container feedback-container">
+                <div class="feedback-layout glass-card">
+                    <div class="feedback-info">
+                        <span class="sub-title">Tu opinión nos importa</span>
+                        <h2 class="section-title">¿Qué te parece <span>la página?</span></h2>
+                        <p class="feedback-desc">
+                            Queremos seguir mejorando este espacio dedicado a Jungkook. Califica tu experiencia y déjanos tus comentarios y sugerencias profesionales para futuras mejoras de accesibilidad o contenido.
+                        </p>
+                        <div class="feedback-decor-stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                    
+                    <div class="feedback-form-side">
+                        <form id="feedbackForm" class="feedback-form-element">
+                            <div class="form-group-star">
+                                <label class="star-rating-label">Tu Calificación:</label>
+                                <div class="star-rating-row" id="starRatingRow">
+                                    <button type="button" class="star-btn" data-value="1" aria-label="Calificar 1 estrella">★</button>
+                                    <button type="button" class="star-btn" data-value="2" aria-label="Calificar 2 estrellas">★</button>
+                                    <button type="button" class="star-btn" data-value="3" aria-label="Calificar 3 estrellas">★</button>
+                                    <button type="button" class="star-btn" data-value="4" aria-label="Calificar 4 estrellas">★</button>
+                                    <button type="button" class="star-btn" data-value="5" aria-label="Calificar 5 estrellas">★</button>
+                                </div>
+                                <input type="hidden" id="ratingValue" name="rating" value="5">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="feedbackName">Nombre o Apodo</label>
+                                <input type="text" id="feedbackName" placeholder="Ingresa tu nombre" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="feedbackEmail">Correo Electrónico</label>
+                                <input type="email" id="feedbackEmail" placeholder="correo@ejemplo.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="feedbackText">Comentarios / Sugerencias</label>
+                                <textarea id="feedbackText" rows="4" placeholder="Cuéntanos qué te gustó o qué deberíamos añadir..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="feedbackSubmitBtn">Enviar Comentarios</button>
+                        </form>
+                        
+                        <!-- Success Feedback Banner -->
+                        <div class="feedback-success-banner" id="feedbackSuccessBanner">
+                            <div class="success-icon">✨</div>
+                            <h3>¡Muchísimas Gracias!</h3>
+                            <p>Tu opinión ha sido registrada. Agradecemos enormemente tus comentarios para seguir perfeccionando este espacio dedicado a Jungkook.</p>
+                            <button type="button" class="btn btn-secondary btn-sm" id="resetFeedbackBtn">Enviar otra sugerencia</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">JK<span>.</span></a>
+                <p class="footer-brand-desc">Un tributo interactivo interactivo al genio musical de Jeon Jungkook de BTS. Diseñado para ARMYs de todo el mundo con pasión y profesionalidad.</p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/bts.bighitofficial/" target="_blank" aria-label="Instagram de BTS">
+                        <!-- IG Icon -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="social-svg"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://open.spotify.com/artist/6kAC4oQ50vqiRM5UuZ1vpm" target="_blank" aria-label="Spotify de Jungkook">
+                        <!-- Spotify Icon -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="social-svg"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+                    </a>
+                    <a href="https://www.youtube.com/user/BANGTANTV" target="_blank" aria-label="YouTube de BTS">
+                        <!-- YT Icon -->
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="social-svg"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-links-column">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#bio">Biografía</a></li>
+                    <li><a href="#discography">Discografía</a></li>
+                    <li><a href="#media">Programas</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links-column">
+                <h4>Comunidad</h4>
+                <ul>
+                    <li><a href="#chat">Live Lounge</a></li>
+                    <li><a href="#feedback">Retroalimentación</a></li>
+                    <li><a href="https://bts-official.jp/" target="_blank">Sitio Oficial BTS</a></li>
+                    <li><a href="https://weverse.io/" target="_blank">Weverse Oficial</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Boletín Dorado</h4>
+                <p>Mantente al día con los últimos lanzamientos y novedades de Jungkook.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Tu correo electrónico" required aria-label="Correo para boletín">
+                    <button type="submit" class="btn btn-primary btn-sm">Suscribir</button>
+                </form>
+                <p class="newsletter-success" id="newsletterSuccess">¡Te has suscrito con éxito! 💜</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Sitio Oficial de Fans. Desarrollado con tecnología de vanguardia y dedicación profesional. Este es un sitio web tributo sin fines de lucro.</p>
+        </div>
+    </footer>
+
+    <!-- Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
